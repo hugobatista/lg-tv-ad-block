@@ -1,4 +1,4 @@
-# LG TV Ad Block List
+# LG TV Ad Block List 📺
 
 A curated hosts list to block advertisements and tracking domains on LG Smart TVs.
 This was tested on webOS version 03.53.45 but should work on other versions as well.
