@@ -61,7 +61,8 @@ If you want maximum blocking, add both files. If you want to keep the Content St
    - **URL**: Paste the raw URL to one of the layer files from this repository
    - Or upload the file directly if you're hosting it locally
 3. Click **Add** to import the list
-4. The changes will apply to all devices on your network after the list updates
+4. Scope the list to the TV. Pi-hole applies adlists to every client by default, so create a client group that contains only your TV and assign this adlist to that group. In AdGuard Home, attach the lists to the TV client instead.
+5. The changes apply after the list updates
 
 Each layer is an independent adlist, so you can enable or disable them separately from the Pi-hole dashboard.
 

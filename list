@@ -342,8 +342,10 @@
 0.0.0.0 us.emp.lgsmartplatform.com
 0.0.0.0 us.ibs.lgappstv.com
 0.0.0.0 us.lgeapi.com
+0.0.0.0 us.lgrecommends.lgappstv.com
 0.0.0.0 us.lgsmartad.com
 0.0.0.0 us.rdx2.lgtvsdp.com
+0.0.0.0 us.rdx2.nextlgsdp.com
 0.0.0.0 uy-ad-lgsmartad-com.aws-prd.net
 0.0.0.0 uy.lgsmartad.com
 0.0.0.0 uz-ad-lgsmartad-com.aws-prd.net
@@ -429,3 +431,4 @@
 
 0.0.0.0 fr.security.lgtvsdp.com
 0.0.0.0 pt.elastic.lgwebostv.com
+0.0.0.0 us.elastic.lgwebostv.com
